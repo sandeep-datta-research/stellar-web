@@ -41,7 +41,7 @@
     <link rel="preload" as="image" href="assets/img/mascot.png" />
 
     <link rel="stylesheet" href="assets/css/site.css?v=20261225a" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261225c" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261225d" />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -130,6 +130,8 @@
           <a href="#support">Support</a>
           <span class="nav-dot" aria-hidden="true"></span>
           <a href="#ask">Ask</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#roadmap">Ideas</a>
         </nav>
 
         <button
@@ -154,6 +156,7 @@
       <a href="#download">Download</a>
       <a href="#support">Support</a>
       <a href="#ask">Ask a Question</a>
+      <a href="#roadmap">Feature Board</a>
       <a href="https://github.com/sandeep-datta-research/stellar-web" target="_blank" rel="noreferrer">
         GitHub
         <span class="nav-star-pill">
@@ -988,6 +991,130 @@
           </form>
         </div>
       </section>
+      <!-- 9. FEATURE REQUESTS & UPVOTE DASHBOARD -->
+      <section class="roadmap-section" id="roadmap" data-wm-host aria-label="Feature Requests Dashboard">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track slow">ROADMAPROADMAPROADMAPROADMAPROADMAP</div>
+        </div>
+
+        <div class="wrap">
+          <div class="roadmap-head">
+            <div>
+              <h2 class="sec-title">Feature board</h2>
+              <p class="sec-sub">
+                Pitch a new idea for Stellar Music or upvote what you want built next. Likes update live for everyone.
+              </p>
+            </div>
+            <div class="roadmap-stats" aria-label="Feature board summary">
+              <div class="roadmap-stat">
+                <strong id="statTotalIdeas">—</strong>
+                <span>Ideas</span>
+              </div>
+              <div class="roadmap-stat accent">
+                <strong id="statTotalLikes">—</strong>
+                <span>Total likes</span>
+              </div>
+              <div class="roadmap-stat">
+                <strong id="statPlannedIdeas">—</strong>
+                <span>Planned</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="roadmap-grid">
+            <form class="feat-form-card" id="featureForm" novalidate>
+              <input type="text" name="_honey" class="ask-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <h3>Request a feature</h3>
+              <p class="feat-form-sub">No login required. Your post shows up on the board right away.</p>
+
+              <label class="ask-field">
+                <span class="ask-label">Feature title <span>Required</span></span>
+                <input
+                  type="text"
+                  id="featTitle"
+                  name="title"
+                  class="ask-input"
+                  placeholder="e.g. Sleep timer with fade-out"
+                  maxlength="90"
+                  required
+                />
+              </label>
+
+              <label class="ask-field">
+                <span class="ask-label">Category</span>
+                <select id="featCategory" name="category" class="ask-input feat-select">
+                  <option value="Android">Android</option>
+                  <option value="TV">TV</option>
+                  <option value="Desktop">Desktop</option>
+                  <option value="iOS">iOS</option>
+                  <option value="Audio Lab">Audio Lab</option>
+                  <option value="Lyrics">Lyrics</option>
+                  <option value="App" selected>General App</option>
+                </select>
+              </label>
+
+              <label class="ask-field">
+                <span class="ask-label">
+                  Details
+                  <span id="featDescCount">0 / 400</span>
+                </span>
+                <textarea
+                  id="featDesc"
+                  name="description"
+                  class="ask-textarea"
+                  style="min-height: 100px"
+                  placeholder="Describe why this feature would help…"
+                  maxlength="400"
+                ></textarea>
+              </label>
+
+              <label class="ask-field">
+                <span class="ask-label">Your name <span>Optional</span></span>
+                <input
+                  type="text"
+                  id="featAuthor"
+                  name="author"
+                  class="ask-input"
+                  placeholder="Anonymous"
+                  maxlength="50"
+                />
+              </label>
+
+              <button type="submit" class="ask-submit press" id="featSubmit" style="width: 100%; margin-top: 4px">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+                <span>Post Feature Idea</span>
+              </button>
+
+              <div class="ask-status" id="featStatus" role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="feat-board">
+              <div class="feat-toolbar">
+                <div class="feat-filters" role="group" aria-label="Filter by category">
+                  <button type="button" class="feat-chip active press" data-feat-filter="All">All</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="Android">Android</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="TV">TV</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="Desktop">Desktop</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="iOS">iOS</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="Audio Lab">Audio Lab</button>
+                  <button type="button" class="feat-chip press" data-feat-filter="Lyrics">Lyrics</button>
+                </div>
+
+                <div class="feat-sort" role="group" aria-label="Sort features">
+                  <button type="button" class="active" data-feat-sort="likes">Most liked</button>
+                  <button type="button" data-feat-sort="new">Newest</button>
+                </div>
+              </div>
+
+              <div class="feat-list" id="featList" aria-live="polite">
+                <div class="feat-empty">Loading community feature ideas…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
@@ -1022,6 +1149,7 @@
             <li><a href="#tour">Quick Tour</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#ask">Ask a Question</a></li>
+            <li><a href="#roadmap">Feature Board</a></li>
           </ul>
         </div>
 
@@ -1124,9 +1252,10 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="assets/js/config.js?v=20261225c"></script>
-    <script src="assets/js/site.js?v=20261225c"></script>
-    <script src="assets/js/home.js?v=20261225c"></script>
-    <script src="assets/js/releases.js?v=20261225c"></script>
+    <script src="assets/js/config.js?v=20261225d"></script>
+    <script src="assets/js/site.js?v=20261225d"></script>
+    <script src="assets/js/home.js?v=20261225d"></script>
+    <script src="assets/js/roadmap.js?v=20261225d"></script>
+    <script src="assets/js/releases.js?v=20261225d"></script>
   </body>
 </html>

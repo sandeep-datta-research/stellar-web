@@ -14,6 +14,10 @@ window.STELLAR_CONFIG = {
   contactEmail: 'sandeepdatta866@gmail.com',
   formEndpoint: 'https://formsubmit.co/ajax/sandeepdatta866@gmail.com',
 
+  // Public Supabase project for live Feature Requests & community upvotes
+  supabaseUrl: 'https://gqwiqsqeoltqwqrceqfn.supabase.co',
+  supabasePublishableKey: 'sb_publishable_ML5A5PobCo40xuLkxMRdYw_k0sXxdUq',
+
   // GitHub repository used for live Star count & Releases hydration
   githubOwner: 'sandeep-datta-research',
   githubRepo: 'stellar-web',
