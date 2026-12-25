@@ -1,36 +1,93 @@
-# Stellar Music — Website
+<div align="center">
+  <img src="assets/img/logo.svg" alt="Stellar Music" width="72" height="72" />
+  <h1>Stellar Music</h1>
+  <p>
+    <strong>The best free, ad-free alternative to <code>lumn.xyz</code> and <code>verci.xyz</code>.</strong><br />
+    Ambient edge lighting, 5 dynamic cover styles, Emoji / Constellation / Kinetic synced lyrics,
+    10-band Audio Lab DSP, 8D spatial audio, and offline library — across Android, Android TV,
+    Windows Desktop, and iOS Web App.
+  </p>
 
-Official landing & download site for **Stellar Music** (`v10.4.0`), built with pure static HTML, CSS, and vanilla JavaScript (inspired by the `mochy.fun` static web architecture).
+  <p>
+    <a href="https://get-stellar-music.vercel.app"><strong>Official Website</strong></a> ·
+    <a href="https://stellar-music-pi.vercel.app"><strong>Launch Web App</strong></a> ·
+    <a href="https://stellar-music-pi.vercel.app/?tv=1"><strong>Web TV Mode</strong></a> ·
+    <a href="https://github.com/sandeep-datta-research/stellar-web/releases/latest"><strong>Latest Releases</strong></a>
+  </p>
 
-## Features
-- **Original Stellar Mascot** floating in front of the rotating orbital SVG ring (plus subtle pointer parallax)
-- **Scroll-pinned Devices Rail** showcasing real screenshots of **Stellar Desktop**, **Phone & iOS**, and **Stellar TV**
-- **Draggable Features Carousel** (Desktop Split Player, Audio Lab 10-band EQ / 8D Orbit, Clean OLED Player, Local & Spotify/Apple Playlist Import, Moods & Search)
-- **Interactive Quick Tour** with live mini-player controls and 4 working tabs driving real phone screens
-- **Live GitHub Stars & Releases Hydration** via `assets/js/releases.js` (configured in `assets/js/config.js`)
-- **All Platforms:**
-  - `downloads/Stellar-Android.apk` (Android Phone + bundled Android TV Leanback)
-  - `downloads/Stellar-iOS.ipa` (AltStore / SideStore / Sideloadly) + zero-warning **iOS Web App (PWA)** Safari install modal
-  - Windows Desktop (`Stellar-Setup.exe` & `Stellar-Portable.exe`) via GitHub Releases
-  - Instant 10-foot **Web TV Mode** (`https://stellar-music-pi.vercel.app/?tv=1`)
-- **Analytics:** Vercel Web Analytics (`/_vercel/insights/script.js`) tracking page views and download button events
-- **Zero-build Hosting:** Ready for both **Vercel** (`vercel.json`) and **GitHub Pages** (`.github/workflows/deploy-pages.yml`)
+  <img src="assets/img/stellar-ambient-sunflower.jpg" alt="Stellar Ambient Full-Screen Mode — Sunflower (Remix)" width="49%" />
+  <img src="assets/img/stellar-ambient-earrings.jpg" alt="Stellar Ambient Full-Screen Mode — Earrings" width="49%" />
+</div>
 
-## Connecting Your Public GitHub Repository
-1. Create a new **public** repo on GitHub named `stellar-web` under `sandeep-datta-research` (so your main app repo `music` can stay private).
-2. Run inside this folder:
-   ```bash
-   git remote add origin https://github.com/sandeep-datta-research/stellar-web.git
-   git push -u origin main
-   ```
-3. To host the Windows desktop installers (>100 MB), create a GitHub Release on `stellar-web` and upload `Stellar-Setup.exe` and `Stellar-Portable.exe` from your `mochy-web/release/` folder.
-4. Once `stellar-web` is public, the site automatically displays live **GitHub Stars** and **release download counts**!
-   (To track stars from another repo, edit `githubOwner` / `githubRepo` in `assets/js/config.js`.)
+---
+
+## Why Stellar Is the Best Alternative to `lumn.xyz` & `verci.xyz`
+
+| Feature | Stellar Music |
+|---|---|
+| **Price / Ads / Account** | Free forever · Zero ads · No account required |
+| **Ambient Edge Light** | Real-time album-extracted glowing rim halo reacting to playback |
+| **5 Dynamic Cover Styles** | `Original`, `Microdots`, `Codestyle`, `Headliner`, `Stitch` |
+| **Multi-Mode Synced Lyrics** | Desktop Split Flow Lyrics + **Emoji**, **Constellation**, and **Kinetic** stages powered by LRCLIB |
+| **Audio Lab (Web Audio DSP)** | 10-band EQ, AutoEq targets (`Harman 2019`, `Sony WH-1000XM5`, `AirPods Pro 2`, `HD 600`), **8D Orbit**, Spatial Stereo, Convolver Reverb, **Slowed + Reverb**, **Nightcore**, Crossmix & live visualizer |
+| **Cross-Platform Apps** | Native **Android + Android TV (Leanback)** APK, **Windows Desktop** (`.exe` installer & portable), **iOS Web App (PWA)** + native **`.ipa`**, and 10-ft **Web TV Mode** |
+| **Offline & Imports** | Import local `MP3 / FLAC / WAV / OGG / M4A` (IndexedDB) and public **Spotify** & **Apple Music** playlists |
+| **Stats & Personalization** | Custom Profile ID card, listening history & 2026 Re'cap genre chart, cover rounding, blur intensity, accent color & lyrics scale |
+
+---
+
+## Screenshots
+
+| Desktop Home | Desktop Split + Flow Lyrics |
+|---|---|
+| <img src="assets/img/stellar-desktop.png" alt="Stellar Desktop Home" /> | <img src="assets/img/stellar-desktop-player.png" alt="Stellar Desktop Split Player" /> |
+
+| Smart TV / Android TV (10-Foot UI) | Mobile Home · Search · Library · Audio Lab |
+|---|---|
+| <img src="assets/img/stellar-tv.png" alt="Stellar TV Mode" /> | <img src="assets/img/stellar-home.png" width="24%" alt="Home" /> <img src="assets/img/stellar-search.png" width="24%" alt="Search" /> <img src="assets/img/stellar-library.png" width="24%" alt="Library" /> <img src="assets/img/stellar-audiolab.png" width="24%" alt="Audio Lab" /> |
+
+---
+
+## Downloads (`v10.4.0`)
+
+All binaries are published publicly on the [Latest Release](https://github.com/sandeep-datta-research/stellar-web/releases/tag/v10.4.0):
+
+| Platform | File / Link | Notes |
+|---|---|---|
+| **Android Phone & Android TV** | [`Stellar-Android.apk`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Android.apk) | 21.6 MB · Native Kotlin + Jetpack Compose + Media3 · Includes `LEANBACK_LAUNCHER` for Android TV / Google TV |
+| **Windows Desktop (Installer)** | [`Stellar-Setup.exe`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Setup.exe) | 122.3 MB · Standalone Electron desktop app |
+| **Windows Desktop (Portable)** | [`Stellar-Portable.exe`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Portable.exe) | 107.4 MB · Run anywhere, no install needed |
+| **iPhone & iPad (iOS Web App)** | [stellar-music-pi.vercel.app](https://stellar-music-pi.vercel.app) | Zero-warning install: open in Safari → **Share** → **Add to Home Screen** |
+| **iOS Native (Sideload)** | [`Stellar-iOS.ipa`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-iOS.ipa) | 0.8 MB · AltStore / SideStore / Sideloadly |
+| **Smart TV (Web Cinema)** | [stellar-music-pi.vercel.app/?tv=1](https://stellar-music-pi.vercel.app/?tv=1) | Full D-pad / remote navigation + glowing ambient rim + full-screen TV lyrics |
+
+---
+
+## Everything Inside This Website Repo
+
+- **Original Stellar Mascot** — Custom anime illustration (`assets/img/mascot.png`) floating in front of the rotating orbital SVG ring with pointer parallax and Download section peek.
+- **Pure Static Architecture** — Zero build step (`index.html`, `assets/css/site.css`, `assets/css/home.css`, `assets/js/site.js`, `assets/js/home.js`, `assets/js/releases.js`, `assets/js/config.js`), inspired by the `mochy.fun` layout rhythm.
+- **Scroll-Pinned Devices Rail** — Desktop horizontal scrub rail + mobile swipe strip for Desktop, Phone/iOS, and TV.
+- **Draggable Features Carousel** — Showcasing Ambient Mode (`Original`, `Microdots`, `Codestyle`, `Headliner`, `Stitch`), Desktop Split Flow Lyrics, Audio Lab DSP, OLED Player, Library Imports, and Search/Moods.
+- **Interactive Quick Tour** — Live mini-player (Play/Pause, Next track, progress bar) + 4 working tabs driving real phone screenshots.
+- **FAQ Accordion** — Covers privacy, Android TV bundling, iOS Web App vs `.ipa`, Windows/Android security warnings, Desktop executables, and lyrics/EQ sources.
+- **Live GitHub Stars & Release Counts** — Powered by `assets/js/releases.js` (1-hour `localStorage` cache) pulling straight from `api.github.com/repos/sandeep-datta-research/stellar-web`.
+- **Analytics** — Vercel Web Analytics (`/_vercel/insights/script.js`) tracking page views and download button events.
+- **Support Modal** — Buy Me a Coffee (`satousandeep@fam` UPI QR) and creator link (`@ifwsaki`).
+- **Dual Hosting Ready** — Configured for both **Vercel** (`vercel.json`) and **GitHub Pages** (`.github/workflows/deploy-pages.yml`).
+
+---
 
 ## Local Preview
-Serve this folder with any static server, e.g.:
+
 ```bash
 npx serve .
 ```
 
-License: **GPL-3.0** · Built by **Sandeep (@ifwsaki)**
+## Open Source & Credits
+
+- **LRCLIB** — [lrclib.net](https://lrclib.net/) (synchronized lyrics)
+- **AutoEq** — [autoeq.app](https://autoeq.app/) (headphone EQ target curves)
+- Licensed under **GPL-3.0**. Not affiliated with Google, Apple, or Spotify.
+
+Built by **Sandeep** ([@ifwsaki](https://www.instagram.com/ifwsaki/))

@@ -415,6 +415,15 @@
   object-position: top center;
 }
 
+.mod-shot-contain {
+  background: #060608;
+}
+
+.mod-shot-contain img {
+  object-fit: contain;
+  object-position: center center;
+}
+
 .mod-feature-card {
   background: #1c1b1d;
   justify-content: space-between;
