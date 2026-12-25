@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.vercel/
+node_modules/
+*.log
+assets/img/sim/
+assets/img/mascot.jpg
+assets/img/mascot-icon.jpg
+
+.vercel
+.env*

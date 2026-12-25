@@ -1,0 +1,41 @@
+// Central configuration for Stellar Music Website
+// Update `githubRepo` once your public repository / releases mirror is created.
+window.STELLAR_CONFIG = {
+  appName: 'Stellar Music',
+  version: '10.4.0',
+  author: 'Sandeep',
+  handle: '@ifwsaki',
+  instagramUrl: 'https://www.instagram.com/ifwsaki/',
+  webAppUrl: 'https://stellar-music-pi.vercel.app',
+  tvAppUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
+  upiId: 'satousandeep@fam',
+  upiUri:
+    'upi://pay?pa=satousandeep@fam&pn=Sandeep&cu=INR&tn=Support%20Stellar%20Music',
+
+  // GitHub repository used for live Star count & Releases hydration
+  githubOwner: 'sandeep-datta-research',
+  githubRepo: 'stellar-web',
+  // Fallback repo for source link (change to public repo URL when ready)
+  githubUrl: 'https://github.com/sandeep-datta-research/stellar-web',
+
+  // Direct download URLs
+  downloads: {
+    androidApk: 'downloads/Stellar-Android.apk',
+    androidApkLabel: 'Stellar-Android.apk',
+    androidApkSize: '21.6 MB',
+    // TV shares the unified Leanback Android APK + instant 10-ft Web TV mode
+    tvApk: 'downloads/Stellar-Android.apk',
+    tvWebUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
+    // Desktop installers (>100 MB) are hosted via GitHub Releases
+    windowsInstaller:
+      'https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Setup.exe',
+    windowsPortable:
+      'https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Portable.exe',
+    windowsReleasesPage:
+      'https://github.com/sandeep-datta-research/stellar-web/releases',
+    // iOS: primary zero-warning PWA + optional native .ipa for AltStore/SideStore
+    iosWebApp: 'https://stellar-music-pi.vercel.app',
+    iosIpa: 'downloads/Stellar-iOS.ipa',
+    iosIpaSize: '0.8 MB',
+  },
+};

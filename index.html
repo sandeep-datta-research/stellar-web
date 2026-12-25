@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Stellar Music — Music, beyond the stars</title>
+    <meta
+      name="description"
+      content="Stellar Music: a free, ad-free music player for Android, Android TV, Windows Desktop, and iOS Web App. Synced lyrics, 10-band Audio Lab EQ, 8D spatial audio, and local library."
+    />
+    <meta name="theme-color" content="#0e0e0f" />
+    <link rel="canonical" href="https://get-stellar-music.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stellar Music" />
+    <meta property="og:title" content="Stellar Music — Music, beyond the stars" />
+    <meta
+      property="og:description"
+      content="Free, ad-free music player for Android, TV, Windows Desktop &amp; iOS Web App. Built by Sandeep."
+    />
+    <meta property="og:image" content="assets/img/stellar-desktop.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stellar Music — Music, beyond the stars" />
+    <meta
+      name="twitter:description"
+      content="Synced lyrics, 10-band Audio Lab EQ, 8D spatial audio, TV mode &amp; offline library."
+    />
+
+    <!-- Fonts: Inter variable + subsetted Fira Code for orbital ring -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Fira+Code:wght@600&text=STELLARMUIC%E2%80%A2%20&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload hero mascot -->
+    <link rel="preload" as="image" href="assets/img/mascot.png" />
+
+    <link rel="stylesheet" href="assets/css/site.css?v=20261225a" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261225a" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Stellar Music",
+            "url": "https://get-stellar-music.vercel.app/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Stellar Music",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Android, Android TV, Windows, iOS Web App, Web",
+            "softwareVersion": "10.4.0",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+            "author": {
+              "@type": "Person",
+              "name": "Sandeep",
+              "url": "https://www.instagram.com/ifwsaki/"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Vercel Web Analytics (privacy-friendly, cookie-free) -->
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+
+  <body class="dots">
+    <!-- TOP NAVIGATION -->
+    <header class="topnav" id="topnav">
+      <div class="topnav-in">
+        <div class="nav-left">
+          <a href="#top" class="nav-brand press" aria-label="Stellar Music home">
+            <img src="assets/img/logo.svg" alt="" width="30" height="30" />
+            <span>Stellar</span>
+          </a>
+          <span class="nav-sep" aria-hidden="true"></span>
+          <a
+            href="https://github.com/sandeep-datta-research/stellar-web"
+            target="_blank"
+            rel="noreferrer"
+            class="nav-gh press"
+            aria-label="Stellar Music on GitHub"
+            data-track="github_nav"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+              />
+            </svg>
+            <span class="nav-star-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2.4l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.3l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.4z"
+                />
+              </svg>
+              <span data-gh-stars data-fallback="Star">Star</span>
+            </span>
+          </a>
+        </div>
+
+        <nav class="nav-links" aria-label="Main">
+          <a href="#features">Features</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#tour">Tour</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#download">Download</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#support">Support</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle press"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navDrawer"
+          aria-label="Open menu"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile menu">
+      <a href="#features">Features</a>
+      <a href="#tour">Quick Tour</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download">Download</a>
+      <a href="#support">Support</a>
+      <a href="https://github.com/sandeep-datta-research/stellar-web" target="_blank" rel="noreferrer">
+        GitHub
+        <span class="nav-star-pill">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.4l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.3l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.4z" />
+          </svg>
+          <span data-gh-stars data-fallback="Star">Star</span>
+        </span>
+      </a>
+    </nav>
+
+    <main id="top">
+      <!-- 1. HERO -->
+      <section class="hero" aria-label="Stellar Music">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="hero-kicker">Music</span>
+            <h1 class="hero-title">Beyond the<br />stars <svg class="hero-star" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C33.8 20.6 43.4 30.2 60 32C43.4 33.8 33.8 43.4 32 60C30.2 43.4 20.6 33.8 4 32C20.6 30.2 30.2 20.6 32 4Z" fill="currentColor"/></svg></h1>
+            <p class="hero-desc">
+              Free, ad-free music player with live synced lyrics, a 10-band Audio Lab equalizer,
+              8D spatial sound, and offline local library — on Phone, TV, Desktop, and iOS.
+            </p>
+            <div class="hero-cta">
+              <a href="#download" class="pill pill-light press" data-track="hero_download">
+                <span class="pill-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4v12m0 0-4.5-4.5M12 16l4.5-4.5M5 20h14" />
+                  </svg>
+                </span>
+                Download Stellar
+              </a>
+              <a
+                href="https://stellar-music-pi.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                class="pill press"
+                data-track="hero_webapp"
+              >
+                <span class="pill-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M8 5.5v13l11-6.5z" />
+                  </svg>
+                </span>
+                Open Web App
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <strong data-gh-version>v10.4.0</strong> · Free &amp; GPL-3.0
+              </span>
+              <span class="hero-meta-item">
+                <svg class="hero-meta-star" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.4l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.3l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.4z" />
+                </svg>
+                <strong data-gh-stars data-fallback="—">—</strong> GitHub stars
+              </span>
+              <span class="hero-meta-item" data-gh-downloads>No account required</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="ring-wrap" aria-hidden="true">
+              <svg class="ring" viewBox="0 0 600 600">
+                <defs>
+                  <path
+                    id="stellarRingPath"
+                    d="M300,300 m-236,0 a236,236 0 1,1 472,0 a236,236 0 1,1 -472,0"
+                  />
+                </defs>
+                <circle class="ring-outer" cx="300" cy="300" r="276" />
+                <text>
+                  <textPath href="#stellarRingPath" startOffset="0%" textLength="1450" lengthAdjust="spacing">
+                    STELLAR MUSIC • STELLAR MUSIC • STELLAR MUSIC •
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+            <div class="mascot-stage" id="mascotStage">
+              <div class="mascot-bob">
+                <img
+                  src="assets/img/mascot.png"
+                  alt="Stellar Music mascot holding a phone displaying the music player"
+                  class="hero-mascot"
+                  width="864"
+                  height="1152"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. DEVICES RAIL -->
+      <section class="devices-rail" id="devicesRail" data-wm-host aria-label="Stellar on every device">
+        <div class="devices-sticky">
+          <div class="watermark" aria-hidden="true">
+            <div class="wm-track">DEVICESDEVICESDEVICESDEVICESDEVICESDEVICES</div>
+          </div>
+
+          <div class="devices-track" id="devicesTrack">
+            <figure class="device-item device-desktop">
+              <div class="device-frame">
+                <img
+                  src="assets/img/stellar-desktop.png"
+                  alt="Stellar Desktop home screen showing curated playlists and featured Starboy track"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="device-cap">
+                <span class="device-label">Stellar Desktop</span>
+                <span class="device-tag">Windows .exe + Web App</span>
+              </figcaption>
+            </figure>
+
+            <figure class="device-item device-phone">
+              <div class="device-frame">
+                <img
+                  src="assets/img/stellar-home.png"
+                  alt="Stellar on phone showing home screen, playlists, artists, and mini player"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="device-cap">
+                <span class="device-label">Phone &amp; iOS</span>
+                <span class="device-tag">Android APK &amp; iOS PWA</span>
+              </figcaption>
+            </figure>
+
+            <figure class="device-item device-tv">
+              <div class="device-frame">
+                <img
+                  src="assets/img/stellar-tv.png"
+                  alt="Stellar TV 10-foot leanback interface with glowing ambient edge lighting"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="device-cap">
+                <span class="device-label">Stellar TV</span>
+                <span class="device-tag">Android TV &amp; Web TV</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="devices-overlay">
+            <div class="wrap">
+              <h2 class="sec-title">Phone, Desktop, TV, you name it.</h2>
+              <p class="sec-sub">
+                Android TV Leanback comes bundled right inside the Android APK, plus an instant
+                10-foot Web TV mode. iPhone &amp; iPad install zero-warning straight from Safari.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FEATURES & PLAYER STYLES CAROUSEL -->
+      <section class="modular-section" id="features" data-wm-host aria-label="Player views and audio features">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track slow rev">FEATURESFEATURESFEATURESFEATURESFEATURESFEATURES</div>
+        </div>
+
+        <div class="mod-scroller" id="modScroller">
+          <div class="modular-grid">
+            <article class="mod-card mod-card-wide">
+              <div class="mod-card-head">
+                <span class="mod-tag">Desktop Split</span>
+                <span style="font-size: 12px; color: var(--faint); font-weight: 700">Synced Lyrics</span>
+              </div>
+              <h3>Flow Lyrics &amp; Ambient Art</h3>
+              <p>Split-screen desktop player with live word-timed LRCLIB lyrics and dynamic album glow.</p>
+              <div class="mod-shot">
+                <img src="assets/img/stellar-desktop-player.png" alt="Stellar Desktop split player with Starboy and synced lyrics" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="mod-card">
+              <div class="mod-card-head">
+                <span class="mod-tag blue">Audio Lab</span>
+                <span style="font-size: 12px; color: var(--faint); font-weight: 700">DSP</span>
+              </div>
+              <h3>10-Band EQ &amp; 8D</h3>
+              <p>AutoEq presets, Slowed + Reverb, Nightcore, Spatial Stereo, and live visualizer.</p>
+              <div class="mod-shot">
+                <img src="assets/img/stellar-audiolab.png" alt="Stellar Audio Lab screen with Equalizer, FX, Slowed + Reverb, Nightcore, and 8D Orbit" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="mod-card">
+              <div class="mod-card-head">
+                <span class="mod-tag">Now Playing</span>
+                <span style="font-size: 12px; color: var(--faint); font-weight: 700">Mobile</span>
+              </div>
+              <h3>Clean OLED Player</h3>
+              <p>Unified Lyrics, Waves, and EQ pills right at your thumb with zero clutter or ads.</p>
+              <div class="mod-shot">
+                <img src="assets/img/stellar-player.png" alt="Stellar mobile full-screen player" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="mod-card">
+              <div class="mod-card-head">
+                <span class="mod-tag blue">Library</span>
+                <span style="font-size: 12px; color: var(--faint); font-weight: 700">Offline</span>
+              </div>
+              <h3>Import Anything</h3>
+              <p>Drop MP3, FLAC, WAV, OGG, or M4A files — or import public Spotify &amp; Apple Music playlists.</p>
+              <div class="mod-shot">
+                <img src="assets/img/stellar-library.png" alt="Stellar library screen with local file import and Spotify playlist import" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="mod-card">
+              <div class="mod-card-head">
+                <span class="mod-tag">Discover</span>
+                <span style="font-size: 12px; color: var(--faint); font-weight: 700">Search</span>
+              </div>
+              <h3>Moods &amp; Instant Search</h3>
+              <p>Jump straight into Chill, Focus, Gaming, Party, or find any song, artist, or album.</p>
+              <div class="mod-shot">
+                <img src="assets/img/stellar-search.png" alt="Stellar search screen with mood cards" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="mod-card mod-feature-card">
+              <div>
+                <div class="mod-card-head">
+                  <span class="mod-tag">Privacy First</span>
+                  <span style="font-size: 12px; color: var(--faint); font-weight: 700">GPL-3.0</span>
+                </div>
+                <h3>Free forever. Zero strings.</h3>
+                <p>No sign-ups required, no tracking scripts inside the app, no subscription walls.</p>
+              </div>
+              <div class="mod-feature-points">
+                <div class="mod-point">Accounts required <span>None</span></div>
+                <div class="mod-point">Audio ads <span>Zero</span></div>
+                <div class="mod-point">Local storage <span>IndexedDB</span></div>
+                <div class="mod-point">Lyrics source <span>LRCLIB</span></div>
+                <div class="mod-point">Headphone EQ <span>AutoEq</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="wrap modular-foot">
+          <div>
+            <h2 class="sec-title">Built for listeners.</h2>
+            <p class="sec-sub">
+              Drag to explore real screenshots captured straight from Stellar v10.4.0 — every
+              feature runs fast with zero paywalls.
+            </p>
+          </div>
+          <div class="mod-arrows">
+            <button type="button" class="mod-arrow press" id="modPrev" aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button type="button" class="mod-arrow press" id="modNext" aria-label="Next slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. INTERACTIVE QUICK TOUR -->
+      <section class="tour-section" id="tour" aria-label="Interactive Quick Tour">
+        <div class="wrap tour-layout">
+          <div class="tour-intro">
+            <h2 class="sec-title">Quick tour here</h2>
+            <p class="sec-sub">Tap around — the mini-player and bottom tabs work just like the real app.</p>
+          </div>
+
+          <div class="tour-controls">
+            <div class="tour-mini" id="tourMini" role="button" tabindex="0" aria-label="Open full-screen player preview">
+              <img src="assets/img/tour-cover-1.png" alt="Track cover" class="tour-mini-art" id="tourArt" />
+              <div class="tour-mini-meta">
+                <div class="tour-mini-title" id="tourTitle">Starboy</div>
+                <div class="tour-mini-artist" id="tourArtist">The Weeknd</div>
+              </div>
+              <div class="tour-mini-btns">
+                <button type="button" class="tour-mini-btn press" id="tourPlayBtn" aria-label="Pause preview">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="5" width="4" height="14" rx="1.2" />
+                    <rect x="14" y="5" width="4" height="14" rx="1.2" />
+                  </svg>
+                </button>
+                <button type="button" class="tour-mini-btn press" id="tourNextBtn" aria-label="Next track">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                    <path d="M5 5.5v13l9.5-6.5zM16 6h2.5v12H16z" />
+                  </svg>
+                </button>
+              </div>
+              <div class="tour-progress-track">
+                <div class="tour-progress-bar" id="tourProgress"></div>
+              </div>
+            </div>
+
+            <div class="tour-nav" role="tablist" aria-label="Stellar app tabs">
+              <div class="tour-nav-hl" id="tourHl" aria-hidden="true"></div>
+              <button type="button" role="tab" aria-selected="true" data-tab="home">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m3 10.5 9-7 9 7V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z" />
+                </svg>
+                Home
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-tab="search">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+                Search
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-tab="library">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M5 5v14M10 5v14M15 6l4 13" />
+                </svg>
+                Library
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-tab="settings">
+                <img src="assets/img/logo.svg" alt="" width="20" height="20" />
+                Stellar
+              </button>
+            </div>
+            <div class="tour-hint">Tip: Click the mini-player bar to slide up the Now Playing view.</div>
+          </div>
+
+          <div class="tour-phone" aria-live="polite">
+            <img src="assets/img/stellar-home.png" alt="Stellar Home screen" class="tour-screen active" data-screen="home" />
+            <img src="assets/img/stellar-search.png" alt="Stellar Search screen" class="tour-screen" data-screen="search" />
+            <img src="assets/img/stellar-library.png" alt="Stellar Library screen" class="tour-screen" data-screen="library" />
+            <img src="assets/img/stellar-settings.png" alt="Stellar Settings screen" class="tour-screen" data-screen="settings" />
+            <img src="assets/img/stellar-player.png" alt="Stellar Now Playing player" class="tour-screen player-layer" data-screen="player" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FAQ -->
+      <section class="faq-section" id="faq" data-wm-host aria-label="Frequently Asked Questions">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track slow">QUESTIONQUESTIONQUESTIONQUESTIONQUESTION</div>
+        </div>
+
+        <div class="wrap faq-grid">
+          <div class="faq-intro">
+            <h2 class="sec-title">Frequently<br />Asked<br />Questions</h2>
+            <p class="sec-sub">Everything you probably wanted to ask before installing Stellar.</p>
+          </div>
+
+          <div class="faq-panel">
+            <div class="faq-item" open>
+              <button type="button" class="faq-q" aria-expanded="true">
+                <span>Do I need an account? Is Stellar really free?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    Yes — free forever with no ads, no paywalls, and no account required. Searching,
+                    streaming, synced lyrics, Audio Lab EQ, and local MP3/FLAC playback all work
+                    immediately and save locally on your device.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Where do I download the Android TV APK?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    It is bundled right inside <code>Stellar-Android.apk</code>. The app includes
+                    the official Android TV <code>LEANBACK_LAUNCHER</code> banner so it appears on
+                    Android TV / Google TV automatically — and you can also launch the 10-foot Web TV
+                    mode anytime at <code>/?tv=1</code>.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>How do I install Stellar on iPhone &amp; iPad?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    Open <code>stellar-music-pi.vercel.app</code> in Safari, tap the <b>Share</b>
+                    button, and choose <b>Add to Home Screen</b> for a full-screen OLED app with zero
+                    warnings and no sideloading. Prefer a native SwiftUI build? Download
+                    <code>Stellar-iOS.ipa</code> for AltStore, SideStore, or Sideloadly.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Why do Windows or Android show a security warning?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    Apps downloaded outside the Play Store or Microsoft Store without paid code
+                    signing certificates always trigger OS warnings (Google Play Protect / Windows
+                    SmartScreen). On Windows click <b>More info → Run anyway</b>, or install the
+                    Web App (PWA) directly from Chrome/Edge for a zero-warning standalone window.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Is Desktop an APK or a Windows installer?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    Desktop uses native Windows executables built with Electron:
+                    <code>Stellar-Setup.exe</code> (standard installer with desktop shortcut) and
+                    <code>Stellar-Portable.exe</code> (run anywhere with no install). Mac &amp; Linux
+                    users can install the full Desktop Web App straight from Chrome, Edge, or Brave.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Where do lyrics and headphone EQ presets come from?</span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-a-wrap">
+                <div class="faq-a">
+                  <div class="faq-a-in">
+                    Synchronized lyrics are powered by <b>LRCLIB</b> with strict title/artist/duration
+                    matching plus a custom editor, and headphone EQ curves use <b>AutoEq</b> targets
+                    (Harman 2019, Sony WH-1000XM5, AirPods Pro 2, Sennheiser HD 600).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. DOWNLOAD NOW -->
+      <section class="download-section" id="download" data-wm-host aria-label="Download Stellar Music">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track">DOWNLOADDOWNLOADDOWNLOADDOWNLOAD</div>
+          <div class="wm-track slow rev" style="margin-top: 24px">DOWNLOADDOWNLOADDOWNLOADDOWNLOAD</div>
+        </div>
+
+        <div class="wrap dl-inner">
+          <div class="dl-head">
+            <div>
+              <h2 class="sec-title">Download now</h2>
+              <p class="sec-sub">Pick your platform. Android APK includes Android TV Leanback automatically.</p>
+            </div>
+            <a
+              href="https://github.com/sandeep-datta-research/stellar-web"
+              target="_blank"
+              rel="noreferrer"
+              class="dl-repo-badge press"
+              data-track="github_dl_badge"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                />
+              </svg>
+              <span>stellar-web</span>
+              <span class="dl-repo-star">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.4l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.3l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.4z" />
+                </svg>
+                <span data-gh-stars data-fallback="Star">—</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="dl-stage">
+            <img src="assets/img/mascot.png" alt="" class="dl-mascot" aria-hidden="true" loading="lazy" />
+
+            <div class="dl-cards">
+              <!-- Card 1: Android Phone + TV APK -->
+              <article class="dl-card">
+                <div class="dl-card-meta">
+                  <div class="dl-ver" data-gh-version>v10.4.0</div>
+                  <h3 class="dl-name">Android &amp; TV</h3>
+                  <div class="dl-sub">Native Kotlin + Compose + Media3 APK · 21.6 MB · Bundles Leanback TV.</div>
+                </div>
+                <div class="dl-actions">
+                  <a
+                    href="downloads/Stellar-Android.apk"
+                    download="Stellar-Android.apk"
+                    class="dl-btn press"
+                    data-track="android_apk"
+                  >
+                    Download APK
+                  </a>
+                  <a
+                    href="https://stellar-music-pi.vercel.app/?tv=1"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="dl-btn dl-btn-soft press"
+                    data-track="tv_web"
+                  >
+                    Open TV Mode
+                  </a>
+                </div>
+                <div class="dl-shot dl-shot-phone" aria-hidden="true">
+                  <img src="assets/img/stellar-home.png" alt="" loading="lazy" />
+                </div>
+              </article>
+
+              <!-- Card 2: Windows Desktop -->
+              <article class="dl-card">
+                <div class="dl-card-meta">
+                  <div class="dl-ver" data-gh-version>v10.4.0</div>
+                  <h3 class="dl-name">Desktop</h3>
+                  <div class="dl-sub">Windows installer &amp; portable .exe via GitHub Releases, or zero-warning Web App.</div>
+                </div>
+                <div class="dl-actions">
+                  <a
+                    href="https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Setup.exe"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="dl-btn press"
+                    data-asset="setup-exe"
+                    data-track="windows_setup"
+                  >
+                    Setup .exe
+                  </a>
+                  <a
+                    href="https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Portable.exe"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="dl-btn dl-btn-soft press"
+                    data-asset="portable-exe"
+                    data-track="windows_portable"
+                  >
+                    Portable .exe
+                  </a>
+                </div>
+                <div class="dl-shot dl-shot-desktop" aria-hidden="true">
+                  <img src="assets/img/stellar-desktop.png" alt="" loading="lazy" />
+                </div>
+              </article>
+
+              <!-- Card 3: iPhone & iPad (iOS Web App + optional IPA) -->
+              <article class="dl-card">
+                <div class="dl-card-meta">
+                  <div class="dl-ver">Zero warning</div>
+                  <h3 class="dl-name">iOS Web App</h3>
+                  <div class="dl-sub">Full-screen OLED Safari app for iPhone &amp; iPad. Optional native .ipa included.</div>
+                </div>
+                <div class="dl-actions">
+                  <button
+                    type="button"
+                    class="dl-btn press"
+                    data-open-modal="iosModal"
+                    data-track="ios_pwa_guide"
+                  >
+                    Install Guide
+                  </button>
+                  <a
+                    href="downloads/Stellar-iOS.ipa"
+                    download="Stellar-iOS.ipa"
+                    class="dl-btn dl-btn-soft press"
+                    data-track="ios_ipa"
+                  >
+                    .ipa (AltStore)
+                  </a>
+                </div>
+                <div class="dl-shot dl-shot-phone" aria-hidden="true">
+                  <img src="assets/img/stellar-player.png" alt="" loading="lazy" />
+                </div>
+              </article>
+
+              <!-- Card 4: Android TV & Smart TV Web Cinema -->
+              <article class="dl-card">
+                <div class="dl-card-meta">
+                  <div class="dl-ver">10-Foot UI</div>
+                  <h3 class="dl-name">Smart TV</h3>
+                  <div class="dl-sub">D-Pad/remote control, edge ambient glow, and full-screen TV lyrics stage.</div>
+                </div>
+                <div class="dl-actions">
+                  <a
+                    href="https://stellar-music-pi.vercel.app/?tv=1"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="dl-btn press"
+                    data-track="smart_tv_launch"
+                  >
+                    Launch Web TV
+                  </a>
+                  <a
+                    href="downloads/Stellar-Android.apk"
+                    download="Stellar-Android.apk"
+                    class="dl-btn dl-btn-soft press"
+                    data-track="tv_apk"
+                  >
+                    TV APK
+                  </a>
+                </div>
+                <div class="dl-shot dl-shot-desktop" aria-hidden="true">
+                  <img src="assets/img/stellar-tv.png" alt="" loading="lazy" />
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="dl-note">
+            <strong>Desktop .exe note:</strong> Windows installers exceed GitHub's 100 MB git file limit,
+            so they are published under <strong>GitHub Releases</strong>. Until you upload
+            <code>Stellar-Setup.exe</code> &amp; <code>Stellar-Portable.exe</code> to your public
+            <code>stellar-web</code> release, anyone can use the instant zero-warning
+            <a href="https://stellar-music-pi.vercel.app" target="_blank" rel="noreferrer" style="text-decoration: underline; color: #fff">Web App</a>
+            right away.
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. COMMUNITY & SUPPORT -->
+      <section class="community-section" id="support" aria-label="Support and Community">
+        <div class="wrap">
+          <h2>Built by Sandeep <svg class="hero-star" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C33.8 20.6 43.4 30.2 60 32C43.4 33.8 33.8 43.4 32 60C30.2 43.4 20.6 33.8 4 32C20.6 30.2 30.2 20.6 32 4Z" fill="currentColor"/></svg></h2>
+          <p class="community-sub">
+            Stellar is free with no ads or paywalls. Star the repo on GitHub, follow updates, or
+            buy me a coffee via UPI.
+          </p>
+          <div class="community-pills">
+            <a
+              href="https://github.com/sandeep-datta-research/stellar-web"
+              target="_blank"
+              rel="noreferrer"
+              class="pill pill-plain press"
+              data-track="community_github"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                />
+              </svg>
+              Star on GitHub
+              <span class="nav-star-pill">
+                <span data-gh-stars data-fallback="★">★</span>
+              </span>
+            </a>
+
+            <button
+              type="button"
+              class="pill pill-light pill-plain press"
+              data-open-modal="coffeeModal"
+              data-track="support_coffee"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM6 2v3M10 2v3M14 2v3" />
+              </svg>
+              Buy Me a Coffee
+            </button>
+
+            <a
+              href="https://www.instagram.com/ifwsaki/"
+              target="_blank"
+              rel="noreferrer"
+              class="pill pill-plain press"
+              data-track="community_ig"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              @ifwsaki
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div>
+          <a href="#top" class="foot-brand">
+            <img src="assets/img/logo.svg" alt="" width="30" height="30" />
+            <span>Stellar Music</span>
+          </a>
+          <p class="foot-note">
+            Free, ad-free music player licensed under GPL-3.0. Not affiliated with Google, Apple, or Spotify.
+            Built by Sandeep (@ifwsaki) · 2026.
+          </p>
+        </div>
+
+        <div class="foot-col">
+          <h4>DOWNLOAD</h4>
+          <ul>
+            <li><a href="downloads/Stellar-Android.apk" download="Stellar-Android.apk">Android &amp; TV (.apk)</a></li>
+            <li><a href="https://github.com/sandeep-datta-research/stellar-web/releases" target="_blank" rel="noreferrer">Windows Desktop (.exe)</a></li>
+            <li><a href="downloads/Stellar-iOS.ipa" download="Stellar-iOS.ipa">iOS Native (.ipa)</a></li>
+            <li><a href="https://stellar-music-pi.vercel.app/?tv=1" target="_blank" rel="noreferrer">Web TV Mode</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><a href="#devicesRail">Devices</a></li>
+            <li><a href="#features">Audio Lab &amp; Lyrics</a></li>
+            <li><a href="#tour">Quick Tour</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>LINKS</h4>
+          <ul>
+            <li><a href="https://stellar-music-pi.vercel.app" target="_blank" rel="noreferrer">Launch Web App</a></li>
+            <li><a href="https://github.com/sandeep-datta-research/stellar-web" target="_blank" rel="noreferrer">GitHub Repository</a></li>
+            <li><a href="https://www.instagram.com/ifwsaki/" target="_blank" rel="noreferrer">Instagram (@ifwsaki)</a></li>
+            <li><a href="https://lrclib.net/" target="_blank" rel="noreferrer">LRCLIB Lyrics</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- iOS Web App Install Modal -->
+    <div class="modal-backdrop" id="iosModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="iosModalTitle">
+      <div class="modal-card">
+        <button type="button" class="modal-close press" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <h3 id="iosModalTitle" style="margin: 0 0 6px; font-size: 24px; font-weight: 800; letter-spacing: -0.03em">
+          Install on iPhone &amp; iPad
+        </h3>
+        <p style="margin: 0; font-size: 14px; color: var(--soft)">
+          Full-screen OLED Home Screen app with zero sideloading and zero security warnings.
+        </p>
+        <div class="step-list">
+          <div class="step-row">
+            <span class="step-num">1</span>
+            <span>Open <b>stellar-music-pi.vercel.app</b> in <b>Safari</b>.</span>
+          </div>
+          <div class="step-row">
+            <span class="step-num">2</span>
+            <span>Tap the <b>Share</b> icon at the bottom of Safari.</span>
+          </div>
+          <div class="step-row">
+            <span class="step-num">3</span>
+            <span>Scroll down and select <b>Add to Home Screen → Add</b>.</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <a
+            href="https://stellar-music-pi.vercel.app"
+            target="_blank"
+            rel="noreferrer"
+            class="dl-btn press"
+            style="flex: 1; justify-content: center; padding: 12px 16px"
+            data-track="ios_modal_open_webapp"
+          >
+            Open in Safari
+          </a>
+          <a
+            href="downloads/Stellar-iOS.ipa"
+            download="Stellar-iOS.ipa"
+            class="dl-btn dl-btn-soft press"
+            style="justify-content: center; padding: 12px 16px"
+            data-track="ios_modal_ipa"
+          >
+            Download .ipa
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Buy Me a Coffee Modal -->
+    <div class="modal-backdrop" id="coffeeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="coffeeModalTitle">
+      <div class="modal-card" style="text-align: center">
+        <button type="button" class="modal-close press" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <h3 id="coffeeModalTitle" style="margin: 0 0 6px; font-size: 24px; font-weight: 800; letter-spacing: -0.03em">
+          Buy Me a Coffee
+        </h3>
+        <p style="margin: 0 auto; font-size: 13.5px; color: var(--soft); max-width: 310px">
+          Stellar is free forever with no ads or paywalls. Support Sandeep via UPI if you enjoy listening!
+        </p>
+        <div class="qr-wrap">
+          <img src="assets/img/upi-qr.png" alt="UPI QR code for satousandeep@fam" />
+        </div>
+        <div class="upi-row">
+          <span>satousandeep@fam</span>
+          <button type="button" class="dl-btn press" id="copyUpiBtn" style="padding: 6px 12px; font-size: 12.5px">
+            Copy
+          </button>
+        </div>
+        <a
+          href="upi://pay?pa=satousandeep@fam&pn=Sandeep&cu=INR&tn=Support%20Stellar%20Music"
+          class="dl-btn press"
+          style="width: 100%; justify-content: center; padding: 12px 16px"
+        >
+          Open UPI App
+        </a>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/config.js?v=20261225a"></script>
+    <script src="assets/js/site.js?v=20261225a"></script>
+    <script src="assets/js/home.js?v=20261225a"></script>
+    <script src="assets/js/releases.js?v=20261225a"></script>
+  </body>
+</html>
