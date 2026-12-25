@@ -209,4 +209,114 @@
       }
     });
   });
+
+  // 6. Ask a Question form -> sends straight to Gmail via FormSubmit AJAX (+ mailto fallback)
+  const askForm = document.getElementById('askForm');
+  if (askForm) {
+    const cfg = window.STELLAR_CONFIG || {};
+    const contactEmail = cfg.contactEmail || 'sandeepdatta866@gmail.com';
+    const endpoint = cfg.formEndpoint || `https://formsubmit.co/ajax/${contactEmail}`;
+
+    const nameEl = document.getElementById('askName');
+    const emailEl = document.getElementById('askEmail');
+    const msgEl = document.getElementById('askMessage');
+    const countEl = document.getElementById('askCount');
+    const submitBtn = document.getElementById('askSubmit');
+    const statusEl = document.getElementById('askStatus');
+    const mailtoEl = document.getElementById('askMailto');
+
+    const setStatus = (kind, text) => {
+      if (!statusEl) return;
+      statusEl.className = `ask-status ${kind}`;
+      statusEl.textContent = text;
+    };
+
+    const syncMailto = () => {
+      if (!mailtoEl) return;
+      const name = (nameEl?.value || '').trim();
+      const body = [name ? `From: ${name}` : '', (msgEl?.value || '').trim()].filter(Boolean).join('\n\n');
+      mailtoEl.href = `mailto:${contactEmail}?subject=${encodeURIComponent(
+        'Stellar Music Question'
+      )}&body=${encodeURIComponent(body)}`;
+    };
+
+    if (msgEl && countEl) {
+      msgEl.addEventListener('input', () => {
+        countEl.textContent = `${msgEl.value.length} / 1000`;
+        syncMailto();
+      });
+    }
+    if (nameEl) nameEl.addEventListener('input', syncMailto);
+    syncMailto();
+
+    askForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      // Honeypot bot check
+      if (askForm.querySelector('input[name="_honey"]')?.value) return;
+
+      const name = (nameEl?.value || '').trim() || 'Anonymous listener';
+      const replyEmail = (emailEl?.value || '').trim();
+      const question = (msgEl?.value || '').trim();
+
+      if (question.length < 4) {
+        setStatus('err', 'Please write a short question before sending.');
+        msgEl?.focus();
+        return;
+      }
+      if (replyEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(replyEmail)) {
+        setStatus('err', 'Please enter a valid email address or leave it blank.');
+        emailEl?.focus();
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.querySelector('span').textContent = 'Sending…';
+      }
+      statusEl.className = 'ask-status';
+      statusEl.textContent = '';
+
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            name,
+            email: replyEmail || 'noreply@get-stellar-music.vercel.app',
+            question,
+            _subject: `Stellar Music Question from ${name}`,
+            _template: 'table',
+            _captcha: 'false',
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+
+        if (!res.ok || data.success === 'false' || data.success === false) {
+          throw new Error(data.message || 'Could not deliver message right now.');
+        }
+
+        if (typeof window.stellarTrack === 'function') {
+          window.stellarTrack('question_submitted', { hasReplyEmail: Boolean(replyEmail) });
+        }
+        askForm.reset();
+        if (countEl) countEl.textContent = '0 / 1000';
+        syncMailto();
+        setStatus('ok', 'Sent! Your question is on its way to Sandeep’s Gmail.');
+        if (typeof window.stellarToast === 'function') window.stellarToast('Question sent!');
+      } catch (err) {
+        setStatus(
+          'err',
+          `Couldn't send automatically (${err?.message || 'network issue'}). Tap "Open Email App" to send directly.`
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.querySelector('span').textContent = 'Send to Gmail';
+        }
+      }
+    });
+  }
 })();

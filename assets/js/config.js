@@ -11,6 +11,8 @@ window.STELLAR_CONFIG = {
   upiId: 'satousandeep@fam',
   upiUri:
     'upi://pay?pa=satousandeep@fam&pn=Sandeep&cu=INR&tn=Support%20Stellar%20Music',
+  contactEmail: 'sandeepdatta866@gmail.com',
+  formEndpoint: 'https://formsubmit.co/ajax/sandeepdatta866@gmail.com',
 
   // GitHub repository used for live Star count & Releases hydration
   githubOwner: 'sandeep-datta-research',

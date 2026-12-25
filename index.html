@@ -41,7 +41,7 @@
     <link rel="preload" as="image" href="assets/img/mascot.png" />
 
     <link rel="stylesheet" href="assets/css/site.css?v=20261225a" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261225b" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261225c" />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -128,6 +128,8 @@
           <a href="#download">Download</a>
           <span class="nav-dot" aria-hidden="true"></span>
           <a href="#support">Support</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#ask">Ask</a>
         </nav>
 
         <button
@@ -151,6 +153,7 @@
       <a href="#faq">FAQ</a>
       <a href="#download">Download</a>
       <a href="#support">Support</a>
+      <a href="#ask">Ask a Question</a>
       <a href="https://github.com/sandeep-datta-research/stellar-web" target="_blank" rel="noreferrer">
         GitHub
         <span class="nav-star-pill">
@@ -888,6 +891,103 @@
           </div>
         </div>
       </section>
+      <!-- 8. ASK A QUESTION -->
+      <section class="ask-section" id="ask" data-wm-host aria-label="Ask a Question">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track slow rev">QUESTIONQUESTIONQUESTIONQUESTIONQUESTION</div>
+        </div>
+
+        <div class="wrap ask-grid">
+          <div>
+            <h2 class="sec-title">Ask a<br />question</h2>
+            <p class="sec-sub">
+              Need help installing an APK, reporting a bug, or requesting a feature? Send it straight
+              to Sandeep&apos;s Gmail.
+            </p>
+            <div class="ask-meta">
+              <div class="ask-meta-row">
+                <span class="ask-meta-dot" aria-hidden="true"></span>
+                <span>Delivered directly to Gmail</span>
+              </div>
+              <div class="ask-meta-row">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                <span>No account or sign-in needed</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="ask-card" id="askForm" novalidate>
+            <input type="text" name="_honey" class="ask-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ask-row">
+              <label class="ask-field">
+                <span class="ask-label">Name <span>Optional</span></span>
+                <input
+                  type="text"
+                  id="askName"
+                  name="name"
+                  class="ask-input"
+                  placeholder="Your name"
+                  maxlength="80"
+                  autocomplete="name"
+                />
+              </label>
+
+              <label class="ask-field">
+                <span class="ask-label">Your Email <span>For reply</span></span>
+                <input
+                  type="email"
+                  id="askEmail"
+                  name="email"
+                  class="ask-input"
+                  placeholder="you@example.com"
+                  maxlength="120"
+                  autocomplete="email"
+                />
+              </label>
+            </div>
+
+            <label class="ask-field">
+              <span class="ask-label">
+                Question
+                <span id="askCount">0 / 1000</span>
+              </span>
+              <textarea
+                id="askMessage"
+                name="question"
+                class="ask-textarea"
+                placeholder="Ask anything about Stellar Music — Android APK, TV Mode, Desktop .exe, iOS Web App, Audio Lab, or bugs…"
+                maxlength="1000"
+                required
+              ></textarea>
+            </label>
+
+            <div class="ask-actions">
+              <button type="submit" class="ask-submit press" id="askSubmit">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13" />
+                  <path d="m22 2-7 20-4-9-9-4Z" />
+                </svg>
+                <span>Send to Gmail</span>
+              </button>
+              <a
+                href="mailto:sandeepdatta866@gmail.com?subject=Stellar%20Music%20Question"
+                class="dl-btn dl-btn-soft press"
+                id="askMailto"
+                style="padding: 13px 18px; font-size: 14px"
+                data-track="ask_mailto"
+              >
+                Open Email App
+              </a>
+            </div>
+
+            <div class="ask-status" id="askStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
@@ -921,6 +1021,7 @@
             <li><a href="#features">Audio Lab &amp; Lyrics</a></li>
             <li><a href="#tour">Quick Tour</a></li>
             <li><a href="#faq">FAQ</a></li>
+            <li><a href="#ask">Ask a Question</a></li>
           </ul>
         </div>
 
@@ -1023,9 +1124,9 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="assets/js/config.js?v=20261225b"></script>
-    <script src="assets/js/site.js?v=20261225b"></script>
-    <script src="assets/js/home.js?v=20261225b"></script>
-    <script src="assets/js/releases.js?v=20261225b"></script>
+    <script src="assets/js/config.js?v=20261225c"></script>
+    <script src="assets/js/site.js?v=20261225c"></script>
+    <script src="assets/js/home.js?v=20261225c"></script>
+    <script src="assets/js/releases.js?v=20261225c"></script>
   </body>
 </html>
