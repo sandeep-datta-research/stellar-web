@@ -1,0 +1,21 @@
+{
+  "name": "Stellar",
+  "short_name": "Stellar",
+  "description": "Stellar — Free, ad-free music player for Android, Android TV, Windows Desktop, and iOS Web App.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0e0f",
+  "theme_color": "#0e0e0f",
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
