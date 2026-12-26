@@ -41,7 +41,7 @@
     <link rel="preload" as="image" href="assets/img/mascot.png" />
 
     <link rel="stylesheet" href="assets/css/site.css?v=20261226a" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261226a" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261226b" />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -136,6 +136,8 @@
           <a href="#tour">Tour</a>
           <span class="nav-dot" aria-hidden="true"></span>
           <a href="#download">Download</a>
+          <span class="nav-dot" aria-hidden="true"></span>
+          <a href="#analytics">Stats</a>
           <span class="nav-dot" aria-hidden="true"></span>
           <a href="#support">Support</a>
           <span class="nav-dot" aria-hidden="true"></span>
@@ -848,7 +850,77 @@
         </div>
       </section>
 
-      <!-- 7. COMMUNITY & SUPPORT -->
+      <!-- 7. LIVE ANALYTICS GRAPHS -->
+      <section class="analytics-section" id="analytics" data-wm-host aria-label="Live Website Analytics">
+        <div class="watermark" aria-hidden="true">
+          <div class="wm-track slow">ANALYTICSANALYTICSANALYTICSANALYTICS</div>
+        </div>
+
+        <div class="wrap">
+          <div class="an-head">
+            <div>
+              <h2 class="sec-title">Live pulse</h2>
+              <p class="sec-sub">
+                Real-time website visits, button clicks, and total app downloads across all platforms.
+              </p>
+            </div>
+            <span class="an-live-pill">
+              <span class="an-live-dot" aria-hidden="true"></span>
+              Last 14 days · Live
+            </span>
+          </div>
+
+          <div class="an-kpis">
+            <div class="an-kpi gold">
+              <span class="an-kpi-label">Website Visits</span>
+              <strong class="an-kpi-val" id="anTotalVisits">—</strong>
+              <span class="an-kpi-sub">14-day sessions</span>
+            </div>
+            <div class="an-kpi green">
+              <span class="an-kpi-label">Total Downloads</span>
+              <strong class="an-kpi-val" id="anTotalDownloads">—</strong>
+              <span class="an-kpi-sub">Site + GitHub Releases</span>
+            </div>
+            <div class="an-kpi blue">
+              <span class="an-kpi-label">Button Clicks</span>
+              <strong class="an-kpi-val" id="anTotalClicks">—</strong>
+              <span class="an-kpi-sub">All CTAs &amp; links</span>
+            </div>
+            <div class="an-kpi">
+              <span class="an-kpi-label">GitHub Stars</span>
+              <strong class="an-kpi-val" data-gh-stars data-fallback="—">—</strong>
+              <span class="an-kpi-sub">sandeep-datta-research/stellar-web</span>
+            </div>
+          </div>
+
+          <div class="an-grid">
+            <div class="an-card">
+              <div class="an-card-top">
+                <h3>14-Day Traffic &amp; Downloads</h3>
+                <div class="feat-sort" role="group" aria-label="Chart metric">
+                  <button type="button" class="active" data-an-metric="all">All</button>
+                  <button type="button" data-an-metric="views">Visits</button>
+                  <button type="button" data-an-metric="downloads">Downloads</button>
+                  <button type="button" data-an-metric="clicks">Clicks</button>
+                </div>
+              </div>
+              <svg class="an-svg" id="anSvgChart" viewBox="0 0 680 230" role="img" aria-label="14-day visits, downloads, and clicks chart"></svg>
+              <div class="an-tooltip" id="anTooltip">Hover or tap any day on the graph for exact numbers.</div>
+            </div>
+
+            <div class="an-card">
+              <div class="an-card-top">
+                <h3>Clicks by Platform</h3>
+              </div>
+              <div class="an-platforms" id="anPlatforms">
+                <div class="an-tooltip">Loading platform breakdown…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. COMMUNITY & SUPPORT -->
       <section class="community-section" id="support" aria-label="Support and Community">
         <div class="wrap">
           <h2>Built by Sandeep <svg class="hero-star" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C33.8 20.6 43.4 30.2 60 32C43.4 33.8 33.8 43.4 32 60C30.2 43.4 20.6 33.8 4 32C20.6 30.2 30.2 20.6 32 4Z" fill="currentColor"/></svg></h2>
@@ -1157,6 +1229,7 @@
             <li><a href="#devicesRail">Devices</a></li>
             <li><a href="#features">Audio Lab &amp; Lyrics</a></li>
             <li><a href="#tour">Quick Tour</a></li>
+            <li><a href="#analytics">Live Analytics</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#ask">Ask a Question</a></li>
             <li><a href="#roadmap">Feature Board</a></li>
@@ -1262,10 +1335,11 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="assets/js/config.js?v=20261225d"></script>
-    <script src="assets/js/site.js?v=20261225d"></script>
-    <script src="assets/js/home.js?v=20261225d"></script>
-    <script src="assets/js/roadmap.js?v=20261225d"></script>
-    <script src="assets/js/releases.js?v=20261226a"></script>
+    <script src="assets/js/config.js?v=20261226b"></script>
+    <script src="assets/js/site.js?v=20261226b"></script>
+    <script src="assets/js/home.js?v=20261226b"></script>
+    <script src="assets/js/analytics.js?v=20261226b"></script>
+    <script src="assets/js/roadmap.js?v=20261226b"></script>
+    <script src="assets/js/releases.js?v=20261226b"></script>
   </body>
 </html>

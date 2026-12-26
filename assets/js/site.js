@@ -14,13 +14,15 @@
     }
   };
 
-  // Track download clicks cleanly
+  // Track download & CTA clicks cleanly (Vercel Analytics + Supabase live stats)
   document.addEventListener('click', (e) => {
     const el = e.target.closest('[data-track]');
     if (!el) return;
-    window.stellarTrack('download_click', {
-      platform: el.getAttribute('data-track') || 'unknown',
-    });
+    const platform = el.getAttribute('data-track') || 'unknown';
+    window.stellarTrack('download_click', { platform });
+    if (typeof window.stellarRecordClick === 'function') {
+      window.stellarRecordClick(platform);
+    }
   });
 
   // Top nav scroll progress (--nav-p)

@@ -38,6 +38,9 @@
       document.querySelectorAll('[data-gh-downloads]').forEach((el) => {
         el.textContent = `${fmtCount(data.totalDownloads)} downloads`;
       });
+      window.dispatchEvent(
+        new CustomEvent('stellar:gh-stats', { detail: { totalDownloads: data.totalDownloads } })
+      );
     }
 
     // Keep direct download buttons pointing at /releases/latest/download/ (never downgrade to stale cached tag)
