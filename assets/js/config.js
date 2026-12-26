@@ -2,7 +2,7 @@
 // Update `githubRepo` once your public repository / releases mirror is created.
 window.STELLAR_CONFIG = {
   appName: 'Stellar Music',
-  version: '10.4.4',
+  version: '10.4.8',
   author: 'Sandeep',
   handle: '@ifwsaki',
   instagramUrl: 'https://www.instagram.com/ifwsaki/',
@@ -28,7 +28,7 @@ window.STELLAR_CONFIG = {
   downloads: {
     androidApk: 'downloads/Stellar-Android.apk',
     androidApkLabel: 'Stellar-Android.apk',
-    androidApkSize: '21.7 MB',
+    androidApkSize: '21.9 MB',
     // TV shares the unified Leanback Android APK + instant 10-ft Web TV mode
     tvApk: 'downloads/Stellar-Android.apk',
     tvWebUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
