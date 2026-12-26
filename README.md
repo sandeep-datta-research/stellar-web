@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/img/logo.svg" alt="Stellar Music" width="72" height="72" />
+  <img src="assets/img/logo.svg" alt="Stellar Music" width="76" height="76" />
   <h1>Stellar Music</h1>
   <p>
     <strong>The best free, ad-free alternative to <code>lumn.xyz</code> and <code>verci.xyz</code>.</strong><br />
@@ -48,13 +48,13 @@
 
 ---
 
-## Downloads (`v10.4.0`)
+## Downloads (`v10.4.8`)
 
-All binaries are published publicly on the [Latest Release](https://github.com/sandeep-datta-research/stellar-web/releases/tag/v10.4.0):
+Latest binaries — APK bundled in this repo and desktop/iOS builds on the [Releases page](https://github.com/sandeep-datta-research/stellar-web/releases):
 
 | Platform | File / Link | Notes |
 |---|---|---|
-| **Android Phone & Android TV** | [`Stellar-Android.apk`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Android.apk) | 21.6 MB · Native Kotlin + Jetpack Compose + Media3 · Includes `LEANBACK_LAUNCHER` for Android TV / Google TV |
+| **Android Phone & Android TV** | [`Stellar-Android.apk`](downloads/Stellar-Android.apk) | 20.9 MB · Native Kotlin + Jetpack Compose + Media3 · Updated cat-headphones logo & Leanback TV banner |
 | **Windows Desktop (Installer)** | [`Stellar-Setup.exe`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Setup.exe) | 122.3 MB · Standalone Electron desktop app |
 | **Windows Desktop (Portable)** | [`Stellar-Portable.exe`](https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Portable.exe) | 107.4 MB · Run anywhere, no install needed |
 | **iPhone & iPad (iOS Web App)** | [stellar-music-pi.vercel.app](https://stellar-music-pi.vercel.app) | Zero-warning install: open in Safari → **Share** → **Add to Home Screen** |

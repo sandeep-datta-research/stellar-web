@@ -145,6 +145,7 @@ button {
 .nav-brand img {
   width: 30px;
   height: 30px;
+  border-radius: 8px;
 }
 
 .nav-sep {
@@ -405,6 +406,7 @@ button {
 .foot-brand img {
   width: 30px;
   height: 30px;
+  border-radius: 8px;
 }
 
 .foot-note {

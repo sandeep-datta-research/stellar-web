@@ -651,6 +651,10 @@
   color: #fff;
 }
 
+.tour-nav button img {
+  border-radius: 5px;
+}
+
 .tour-hint {
   font-size: 12.5px;
   font-weight: 600;
