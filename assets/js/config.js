@@ -2,7 +2,7 @@
 // Update `githubRepo` once your public repository / releases mirror is created.
 window.STELLAR_CONFIG = {
   appName: 'Stellar Music',
-  version: '10.4.2',
+  version: '10.4.3',
   author: 'Sandeep',
   handle: '@ifwsaki',
   instagramUrl: 'https://www.instagram.com/ifwsaki/',
