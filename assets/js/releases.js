@@ -4,8 +4,8 @@
   const cfg = window.STELLAR_CONFIG || {};
   const owner = cfg.githubOwner || 'sandeep-datta-research';
   const repo = cfg.githubRepo || 'stellar-web';
-  const CACHE_KEY = `stellar-gh-cache-${owner}-${repo}`;
-  const CACHE_TTL = 60 * 60 * 1000; // 1 hour
+  const CACHE_KEY = `stellar-gh-cache-v2-${owner}-${repo}`;
+  const CACHE_TTL = 5 * 60 * 1000; // 5 minutes so new releases show up right away
 
   const fmtCount = (n) => {
     if (typeof n !== 'number' || !Number.isFinite(n)) return '';
@@ -40,12 +40,12 @@
       });
     }
 
-    // Hydrate direct asset links if GitHub Releases provides them
+    // Keep direct download buttons pointing at /releases/latest/download/ (never downgrade to stale cached tag)
     if (data.assets) {
       const setup = document.querySelector('[data-asset="setup-exe"]');
       const portable = document.querySelector('[data-asset="portable-exe"]');
-      if (setup && data.assets.setupExe) setup.href = data.assets.setupExe;
-      if (portable && data.assets.portableExe) portable.href = data.assets.portableExe;
+      if (setup) setup.href = `https://github.com/${owner}/${repo}/releases/latest/download/Stellar-Setup.exe`;
+      if (portable) portable.href = `https://github.com/${owner}/${repo}/releases/latest/download/Stellar-Portable.exe`;
     }
   };
 
@@ -86,25 +86,16 @@
     }
 
     try {
-      const relRes = await fetch(
-        `https://api.github.com/repos/${owner}/${repo}/releases?per_page=20`,
+      const latestRes = await fetch(
+        `https://api.github.com/repos/${owner}/${repo}/releases/latest`,
         { headers: { Accept: 'application/vnd.github+json' } }
       );
-      if (relRes.ok) {
-        const releases = await relRes.json();
-        if (Array.isArray(releases) && releases.length) {
-          result.latestVersion = releases[0].tag_name || releases[0].name || null;
-          releases.forEach((rel) => {
-            if (!Array.isArray(rel.assets)) return;
-            rel.assets.forEach((asset) => {
-              result.totalDownloads += asset.download_count || 0;
-              if (!result.assets.setupExe && /Stellar-Setup\.exe$/i.test(asset.name)) {
-                result.assets.setupExe = asset.browser_download_url;
-              }
-              if (!result.assets.portableExe && /Stellar-Portable\.exe$/i.test(asset.name)) {
-                result.assets.portableExe = asset.browser_download_url;
-              }
-            });
+      if (latestRes.ok) {
+        const latest = await latestRes.json();
+        result.latestVersion = latest.tag_name || latest.name || null;
+        if (Array.isArray(latest.assets)) {
+          latest.assets.forEach((asset) => {
+            result.totalDownloads += asset.download_count || 0;
           });
         }
       }
