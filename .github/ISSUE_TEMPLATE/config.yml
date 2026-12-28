@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Feature Board & Upvotes
+    url: https://get-stellar-music.vercel.app/#roadmap
+    about: Pitch new ideas and vote on features other listeners want most.
+  - name: Ask a Question
+    url: https://get-stellar-music.vercel.app/#ask
+    about: Send a quick support question directly to the maintainer.

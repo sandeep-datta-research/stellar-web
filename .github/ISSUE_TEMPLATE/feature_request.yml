@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Stellar Music
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Have an idea for Stellar Music? You can also upvote ideas on the live [Feature Board](https://get-stellar-music.vercel.app/#roadmap).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Target Platform / Area
+      options:
+        - Android
+        - Android Minimal
+        - TV Mode
+        - Windows Desktop
+        - iOS Web App / Native
+        - Audio Lab (EQ / DSP)
+        - Lyrics
+        - Website
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Describe the feature
+      description: Explain what you want added and why it would be useful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or references (optional)
+      description: Any UI references, behaviors, or workarounds you've tried.
