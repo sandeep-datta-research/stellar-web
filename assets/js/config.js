@@ -6,8 +6,8 @@ window.STELLAR_CONFIG = {
   author: 'Sandeep',
   handle: '@ifwsaki',
   instagramUrl: 'https://www.instagram.com/ifwsaki/',
-  webAppUrl: 'https://stellar-music-pi.vercel.app',
-  tvAppUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
+  webAppUrl: 'https://stellar-music-player.netlify.app',
+  tvAppUrl: 'https://stellar-music-player.netlify.app/?tv=1',
   upiId: 'satousandeep@fam',
   upiUri:
     'upi://pay?pa=satousandeep@fam&pn=Sandeep&cu=INR&tn=Support%20Stellar%20Music',
@@ -26,13 +26,13 @@ window.STELLAR_CONFIG = {
 
   // Direct download URLs
   downloads: {
-    androidApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Android.apk',
+    androidApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Android.apk',
     androidApkLabel: 'Stellar-Android.apk',
     androidApkSize: '21.0 MB',
-    androidMinimalApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Minimal-Android.apk',
+    androidMinimalApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Minimal-Android.apk',
     // TV shares the unified Leanback Android APK + instant 10-ft Web TV mode
-    tvApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Android.apk',
-    tvWebUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
+    tvApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Android.apk',
+    tvWebUrl: 'https://stellar-music-player.netlify.app/?tv=1',
     // Desktop installers (>100 MB) are hosted via GitHub Releases
     windowsInstaller:
       'https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Setup.exe',
@@ -41,8 +41,8 @@ window.STELLAR_CONFIG = {
     windowsReleasesPage:
       'https://github.com/sandeep-datta-research/stellar-web/releases',
     // iOS: primary zero-warning PWA + optional native .ipa for AltStore/SideStore
-    iosWebApp: 'https://stellar-music-pi.vercel.app',
-    iosIpa: 'https://stellar-music-pi.vercel.app/downloads/Stellar-iOS.ipa',
+    iosWebApp: 'https://stellar-music-player.netlify.app',
+    iosIpa: 'https://stellar-music-player.netlify.app/downloads/Stellar-iOS.ipa',
     iosIpaSize: '0.8 MB',
   },
 };

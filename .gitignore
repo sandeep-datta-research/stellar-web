@@ -9,3 +9,6 @@ assets/img/mascot-icon.jpg
 
 .vercel
 .env*
+
+.netlify/
+
