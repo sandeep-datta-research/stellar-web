@@ -26,11 +26,12 @@ window.STELLAR_CONFIG = {
 
   // Direct download URLs
   downloads: {
-    androidApk: 'downloads/Stellar-Android.apk',
+    androidApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Android.apk',
     androidApkLabel: 'Stellar-Android.apk',
-    androidApkSize: '21.9 MB',
+    androidApkSize: '21.0 MB',
+    androidMinimalApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Minimal-Android.apk',
     // TV shares the unified Leanback Android APK + instant 10-ft Web TV mode
-    tvApk: 'downloads/Stellar-Android.apk',
+    tvApk: 'https://stellar-music-pi.vercel.app/downloads/Stellar-Android.apk',
     tvWebUrl: 'https://stellar-music-pi.vercel.app/?tv=1',
     // Desktop installers (>100 MB) are hosted via GitHub Releases
     windowsInstaller:
@@ -41,7 +42,7 @@ window.STELLAR_CONFIG = {
       'https://github.com/sandeep-datta-research/stellar-web/releases',
     // iOS: primary zero-warning PWA + optional native .ipa for AltStore/SideStore
     iosWebApp: 'https://stellar-music-pi.vercel.app',
-    iosIpa: 'downloads/Stellar-iOS.ipa',
+    iosIpa: 'https://stellar-music-pi.vercel.app/downloads/Stellar-iOS.ipa',
     iosIpaSize: '0.8 MB',
   },
 };
