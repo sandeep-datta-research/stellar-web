@@ -29,7 +29,8 @@ window.STELLAR_CONFIG = {
     androidApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Android.apk',
     androidApkLabel: 'Stellar-Android.apk',
     androidApkSize: '21.0 MB',
-    androidMinimalApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Minimal-Android.apk',
+    androidMinimalApk:
+      'https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-Minimal-Android.apk',
     // TV shares the unified Leanback Android APK + instant 10-ft Web TV mode
     tvApk: 'https://stellar-music-player.netlify.app/downloads/Stellar-Android.apk',
     tvWebUrl: 'https://stellar-music-player.netlify.app/?tv=1',
