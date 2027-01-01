@@ -43,7 +43,8 @@ window.STELLAR_CONFIG = {
       'https://github.com/sandeep-datta-research/stellar-web/releases',
     // iOS: primary zero-warning PWA + optional native .ipa for AltStore/SideStore
     iosWebApp: 'https://stellar-music-player.netlify.app',
-    iosIpa: 'https://stellar-music-player.netlify.app/downloads/Stellar-iOS.ipa',
+    iosIpa:
+      'https://github.com/sandeep-datta-research/stellar-web/releases/latest/download/Stellar-iOS.ipa',
     iosIpaSize: '0.8 MB',
   },
 };
