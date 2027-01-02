@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://get-stellar-music.vercel.app/sitemap.xml
+Sitemap: https://get-stellar-music.pages.dev/sitemap.xml
